@@ -1,0 +1,2 @@
+# The catalogue is signed byte for byte: never convert its line endings.
+catalog/* -text

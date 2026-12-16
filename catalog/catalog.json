@@ -1,0 +1,22 @@
+{
+ "format": 1,
+ "serial": 8,
+ "generated": "2026-12-16T00:26:48Z",
+ "patches": [
+  {
+   "id": "dqxi-en",
+   "version": "1.0",
+   "title_id": "0004000000199200",
+   "name": "Dragon Quest XI - English translation (v1)",
+   "description": "Full english translation of the game. Japanese game without update. Requires Luma3DS 13.5+ with game patching enabled. Press X for the release notes.",
+   "author": "World Tree Translation Team",
+   "game": "Dragon Quest XI",
+   "update_version": "none",
+   "size": 4681419,
+   "sha256": "319447cd23806bd93b012e44527fdc1085aec99ddd03ab4e9435c9b73280b180",
+   "urls": [
+    "https://github.com/World-Tree-Translation/DragonQuestXI3DSTranslation/releases/download/v1/dqxi-en-v1.zip"
+   ]
+  }
+ ]
+}
