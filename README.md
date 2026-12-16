@@ -13,6 +13,10 @@ Download the latest release, then either:
 - install `LayerPatches.cia` with FBI
 - copy `LayerPatches.3dsx` to `sd:/3ds/` and start it from Homebrew Launcher.
 
+To install the CIA directly from your 3DS, open FBI, choose Remote Install, then Scan QR Code, and scan this code. It always downloads the latest release.
+
+<p align="center"><img src="qr-cia.png" alt="QR code to install LayerPatches.cia with FBI" width="200"></p>
+
 ## Usage
 
 - Put patch packages (`.zip`) in `sd:/layerpatches/`. With Wi-Fi on, the packages of the online catalogue are listed too.
