@@ -1,21 +1,35 @@
 {
  "format": 1,
- "serial": 8,
- "generated": "2026-12-16T00:26:48Z",
+ "serial": 10,
+ "generated": "2026-12-25T08:09:18Z",
+ "app": {
+  "version": "1.6.1",
+  "notes": "New actions: repair duplicate patch folders, and clean up everything for a game (cheats are kept).",
+  "cia": {
+   "url": "https://github.com/World-Tree-Translation/LayerPatches/releases/download/v1.6.1/LayerPatches.cia",
+   "size": 1287104,
+   "sha256": "7e7c2daf485de83b86077066335f7d9bb3e4e60360a5ef8b07edde52de7652ba"
+  },
+  "3dsx": {
+   "url": "https://github.com/World-Tree-Translation/LayerPatches/releases/download/v1.6.1/LayerPatches.3dsx",
+   "size": 1695220,
+   "sha256": "5576dd3a716842f5fbf5691ea713647a5ae0bdad13d8381ee33f4ed2d930a57e"
+  }
+ },
  "patches": [
   {
    "id": "dqxi-en",
-   "version": "1.0",
+   "version": "1.1",
    "title_id": "0004000000199200",
-   "name": "Dragon Quest XI - English translation (v1)",
-   "description": "Full english translation of the game. Japanese game without update. Requires Luma3DS 13.5+ with game patching enabled. Press X for the release notes.",
+   "name": "Dragon Quest XI v1.1 \"Merry Christmas\"",
+   "description": "Full English translation of the game. Japanese game without update. Requires Luma3DS 13.5+ with game patching enabled. Press X for the release notes.",
    "author": "World Tree Translation Team",
    "game": "Dragon Quest XI",
    "update_version": "none",
-   "size": 4681419,
-   "sha256": "319447cd23806bd93b012e44527fdc1085aec99ddd03ab4e9435c9b73280b180",
+   "size": 4697258,
+   "sha256": "bc0adf2c853522ae4f56d00bdfa3c3cdf7fec33294eed1676572d59284f0e85f",
    "urls": [
-    "https://github.com/World-Tree-Translation/DragonQuestXI3DSTranslation/releases/download/v1/dqxi-en-v1.zip"
+    "https://github.com/World-Tree-Translation/DragonQuestXI3DSTranslation/releases/download/v1.1/dqxi-en-v1.1.zip"
    ]
   }
  ]
