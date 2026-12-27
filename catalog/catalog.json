@@ -1,21 +1,56 @@
 {
  "format": 1,
- "serial": 8,
- "generated": "2026-12-16T00:26:48Z",
+ "serial": 13,
+ "generated": "2026-12-27T19:37:07Z",
+ "app": {
+  "version": "1.7.1",
+  "notes": "Fixes the \"AM: write error\" when updating to 1.7.0. One patch can be turned off without touching the others, the list shows the patches for your games (SELECT: all), and a warning appears when Luma's game patching is off.",
+  "cia": {
+   "url": "https://github.com/World-Tree-Translation/LayerPatches/releases/download/v1.7.1/LayerPatches.cia",
+   "size": 1303488,
+   "sha256": "413635a58bb1dea7b7d3519c7d874e500449123348bd12ecd84221057181cb40"
+  },
+  "3dsx": {
+   "url": "https://github.com/World-Tree-Translation/LayerPatches/releases/download/v1.7.1/LayerPatches.3dsx",
+   "size": 1718092,
+   "sha256": "9dd9fb4d3e1d90ce9ba083dd16dc996b747741749aa195512138ccf104da3758"
+  }
+ },
  "patches": [
   {
    "id": "dqxi-en",
-   "version": "1.0",
+   "version": "1.1",
    "title_id": "0004000000199200",
-   "name": "Dragon Quest XI - English translation (v1)",
-   "description": "Full english translation of the game. Japanese game without update. Requires Luma3DS 13.5+ with game patching enabled. Press X for the release notes.",
+   "name": "Dragon Quest XI v1.1 \"Merry Christmas\"",
+   "description": "Full English translation of the game. Japanese game without update. Requires Luma3DS 13.5+ with game patching enabled. Press X for the release notes.",
    "author": "World Tree Translation Team",
    "game": "Dragon Quest XI",
    "update_version": "none",
-   "size": 4681419,
-   "sha256": "319447cd23806bd93b012e44527fdc1085aec99ddd03ab4e9435c9b73280b180",
+   "size": 4697258,
+   "sha256": "bc0adf2c853522ae4f56d00bdfa3c3cdf7fec33294eed1676572d59284f0e85f",
    "urls": [
-    "https://github.com/World-Tree-Translation/DragonQuestXI3DSTranslation/releases/download/v1/dqxi-en-v1.zip"
+    "https://github.com/World-Tree-Translation/DragonQuestXI3DSTranslation/releases/download/v1.1/dqxi-en-v1.1.zip"
+   ]
+  },
+  {
+   "id": "dqmt-en",
+   "version": "1.2.1",
+   "title_id": "0004000000074600",
+   "name": {
+    "en": "DQM Terry's Wonderland 3D - English",
+    "fr": "DQM Terry's Wonderland 3D - traduction anglaise"
+   },
+   "description": {
+    "en": "Fan translation by Z6n4, continued by Ich73 (github.com/Ich73/DQMT-FanTranslation). For game version 1.0 only, without any update.",
+    "fr": "Traduction de fans par Z6n4, reprise par Ich73 (github.com/Ich73/DQMT-FanTranslation). Pour la version 1.0 du jeu seulement, sans mise à jour."
+   },
+   "author": "Z6n4, Ich73",
+   "game": "Dragon Quest Monsters: Terry's Wonderland 3D",
+   "update_version": "none",
+   "size": 3151000,
+   "sha256": "5d28eb31f6738be446f311cfca625396e6e1dd36e2dcb91196bd90f919f672b9",
+   "urls": [
+    "https://github.com/World-Tree-Translation/LayerPatches/releases/download/dqmt-en-v1.2.1/dqmt-en-v1.2.1.zip"
    ]
   }
  ]
