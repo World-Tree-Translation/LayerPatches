@@ -1,19 +1,19 @@
 {
  "format": 1,
- "serial": 13,
- "generated": "2026-12-27T19:37:07Z",
+ "serial": 14,
+ "generated": "2026-12-30T22:14:22Z",
  "app": {
-  "version": "1.7.1",
-  "notes": "Fixes the \"AM: write error\" when updating to 1.7.0. One patch can be turned off without touching the others, the list shows the patches for your games (SELECT: all), and a warning appears when Luma's game patching is off.",
+  "version": "1.8.1",
+  "notes": "Much faster installation of large patches, with progress in MB. Patches that add to another one, such as voices, are supported. New \"Installed\" view (SELECT) and a switch to turn each patch on or off.",
   "cia": {
-   "url": "https://github.com/World-Tree-Translation/LayerPatches/releases/download/v1.7.1/LayerPatches.cia",
-   "size": 1303488,
-   "sha256": "413635a58bb1dea7b7d3519c7d874e500449123348bd12ecd84221057181cb40"
+   "url": "https://github.com/World-Tree-Translation/LayerPatches/releases/download/v1.8.1/LayerPatches.cia",
+   "size": 1332160,
+   "sha256": "2c7c23f5912da0091375bdac0a0bbf6475f7b4865cfe120e291c345c7956072c"
   },
   "3dsx": {
-   "url": "https://github.com/World-Tree-Translation/LayerPatches/releases/download/v1.7.1/LayerPatches.3dsx",
-   "size": 1718092,
-   "sha256": "9dd9fb4d3e1d90ce9ba083dd16dc996b747741749aa195512138ccf104da3758"
+   "url": "https://github.com/World-Tree-Translation/LayerPatches/releases/download/v1.8.1/LayerPatches.3dsx",
+   "size": 1776560,
+   "sha256": "085a01cb515e3a0fc2638415164fad1b19498b3cf4e1d488e90a3247bda1517f"
   }
  },
  "patches": [

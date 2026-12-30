@@ -1,0 +1,111 @@
+name: Add a patch to the catalog
+description: Ask for your patch, or a new version of it, to be listed in the online catalog of LayerPatches.
+title: "[Catalog] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please make your package with `layerpack` first: see the [guide](https://github.com/World-Tree-Translation/LayerPatches/blob/main/tools/README.md).
+        The file behind the link must never change afterwards: a new version needs a new file and a new issue.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Request
+      options:
+        - New patch
+        - New version of a patch already in the catalog
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Direct link to the zip
+      description: It must start with https:// and give the zip itself, not a web page. Do not attach the zip to this issue.
+      placeholder: https://github.com/you/your-patch/releases/download/v1.0/my-patch-1.0.zip
+    validations:
+      required: true
+  - type: input
+    id: sha256
+    attributes:
+      label: SHA-256 of the zip
+      description: "Windows: certutil -hashfile my-patch-1.0.zip SHA256. Linux: sha256sum my-patch-1.0.zip"
+    validations:
+      required: true
+  - type: input
+    id: id
+    attributes:
+      label: Id and version
+      description: The same as in the package. The version is made of digits and dots.
+      placeholder: my-patch, 1.0
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name shown to players
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Author or team
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Short description
+      description: One to three sentences, shown in the app.
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game and title ID
+      placeholder: Dragon Quest XI, 0004000000199200
+    validations:
+      required: true
+  - type: input
+    id: game_version
+    attributes:
+      label: Game region, version and update
+      placeholder: Japanese, version 1.0, without update
+    validations:
+      required: true
+  - type: input
+    id: requires
+    attributes:
+      label: Patch it needs (add-ons only)
+      description: Id and versions of the patch that yours adds to. Leave empty if it only needs the game.
+      placeholder: dqxi-en, 1.1
+  - type: textarea
+    id: check
+    attributes:
+      label: Output of "layerpack check"
+      description: Copy everything it printed. If files of the game are stored whole, explain why they are needed.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: tested
+    attributes:
+      label: What you tested
+      description: Console model, Luma3DS version, and what you played.
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Page of your project
+      description: Where players can read more and report problems.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Before sending
+      options:
+        - label: This is my own work, or I have permission to share it.
+          required: true
+        - label: The package does not contain the game.
+          required: true
+        - label: I will not replace the file behind the link.
+          required: true

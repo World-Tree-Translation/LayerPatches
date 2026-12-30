@@ -25,6 +25,12 @@ To install the CIA directly from your 3DS, open FBI, choose Remote Install, then
 
 The online catalogue is signed, and every download is checked against its size and SHA-256 before it is installed. If you have an error, please check your game version, and report an issue here.
 
+## Make your own patches
+
+The [`tools`](tools/) folder has the source code of `layerpack`, the program that turns a LayeredFS folder or an existing patch into a package for LayerPatches. The [guide](tools/README.md) has complete examples, including patches that add to another one, such as voices on top of a translation.
+
+To have your patch listed in the online catalogue, [open an issue](https://github.com/World-Tree-Translation/LayerPatches/issues/new?template=add-to-catalog.yml) with the information that the form asks for.
+
 ## License
 
 See [LICENSE](LICENSE). The licences of the libraries LayerPatches uses are in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
