@@ -1,19 +1,19 @@
 {
  "format": 1,
- "serial": 15,
- "generated": "2026-12-30T22:40:35Z",
+ "serial": 16,
+ "generated": "2026-12-31T09:35:15Z",
  "app": {
-  "version": "1.8.2",
-  "notes": "\"Disable this patch\" is now a plain button, shown only for the installed version. Since 1.7.1: much faster installation of large patches, patches that add to another one (such as voices), and an \"Installed\" view (SELECT).",
+  "version": "1.8.3",
+  "notes": "\"Verify\" and \"Uninstall\" are now shown only for the installed version, like \"Disable this patch\". Since 1.7.1: much faster installation of large patches, patches that add to another one (such as voices), and an \"Installed\" view (SELECT).",
   "cia": {
-   "url": "https://github.com/World-Tree-Translation/LayerPatches/releases/download/v1.8.2/LayerPatches.cia",
+   "url": "https://github.com/World-Tree-Translation/LayerPatches/releases/download/v1.8.3/LayerPatches.cia",
    "size": 1332160,
-   "sha256": "cada3d29565c4c6690d514fccb8ee07a48e2647c1a5842be3b3511ec210a4d44"
+   "sha256": "31e5575b828824ee8c1a2af0bf81c3769f384a3e2a29b180d385a3b5b736c348"
   },
   "3dsx": {
-   "url": "https://github.com/World-Tree-Translation/LayerPatches/releases/download/v1.8.2/LayerPatches.3dsx",
-   "size": 1776800,
-   "sha256": "8f86b650ce971ec1200ad8fda452d12fd9127a5692dabf2cd1225c1de77bb0a9"
+   "url": "https://github.com/World-Tree-Translation/LayerPatches/releases/download/v1.8.3/LayerPatches.3dsx",
+   "size": 1776988,
+   "sha256": "d0cdbacc9c9bad0d3b5dd84a8f2e3fa429a6deb28dac6513a8e887a5ce657dde"
   }
  },
  "patches": [
