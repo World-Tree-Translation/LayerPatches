@@ -1,7 +1,7 @@
 {
  "format": 1,
- "serial": 16,
- "generated": "2026-12-31T09:35:15Z",
+ "serial": 17,
+ "generated": "2026-12-31T14:59:55Z",
  "app": {
   "version": "1.8.3",
   "notes": "\"Verify\" and \"Uninstall\" are now shown only for the installed version, like \"Disable this patch\". Since 1.7.1: much faster installation of large patches, patches that add to another one (such as voices), and an \"Installed\" view (SELECT).",
@@ -17,21 +17,6 @@
   }
  },
  "patches": [
-  {
-   "id": "dqxi-en",
-   "version": "1.1",
-   "title_id": "0004000000199200",
-   "name": "Dragon Quest XI v1.1 \"Merry Christmas\"",
-   "description": "Full English translation of the game. Japanese game without update. Requires Luma3DS 13.5+ with game patching enabled. Press X for the release notes.",
-   "author": "World Tree Translation Team",
-   "game": "Dragon Quest XI",
-   "update_version": "none",
-   "size": 4697258,
-   "sha256": "bc0adf2c853522ae4f56d00bdfa3c3cdf7fec33294eed1676572d59284f0e85f",
-   "urls": [
-    "https://github.com/World-Tree-Translation/DragonQuestXI3DSTranslation/releases/download/v1.1/dqxi-en-v1.1.zip"
-   ]
-  },
   {
    "id": "dqmt-en",
    "version": "1.2.1",
@@ -51,6 +36,21 @@
    "sha256": "5d28eb31f6738be446f311cfca625396e6e1dd36e2dcb91196bd90f919f672b9",
    "urls": [
     "https://github.com/World-Tree-Translation/LayerPatches/releases/download/dqmt-en-v1.2.1/dqmt-en-v1.2.1.zip"
+   ]
+  },
+  {
+   "id": "dqxi-en",
+   "version": "1.2",
+   "title_id": "0004000000199200",
+   "name": "DQXI v1.2 \"Happy new year 2027!\"",
+   "description": "Full English translation of the game. Japanese game without update. Requires Luma3DS 13.5+ with game patching enabled. Press X for the release notes.",
+   "author": "World Tree Translation Team",
+   "game": "Dragon Quest XI",
+   "update_version": "none",
+   "size": 4691590,
+   "sha256": "d6e0e14a344a04f57fe79bbda1056648006d164bd5e4189fb643f00d9a2711e5",
+   "urls": [
+    "https://github.com/World-Tree-Translation/DragonQuestXI3DSTranslation/releases/download/v1.2/dqxi-en-v1.2.zip"
    ]
   }
  ]
