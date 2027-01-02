@@ -1,7 +1,8 @@
 {
  "format": 1,
- "serial": 17,
- "generated": "2026-12-31T14:59:55Z",
+ "serial": 18,
+ "generated": "2027-01-02T08:13:16Z",
+ "min_app_version": "1.8.1",
  "app": {
   "version": "1.8.3",
   "notes": "\"Verify\" and \"Uninstall\" are now shown only for the installed version, like \"Disable this patch\". Since 1.7.1: much faster installation of large patches, patches that add to another one (such as voices), and an \"Installed\" view (SELECT).",
@@ -52,6 +53,45 @@
    "urls": [
     "https://github.com/World-Tree-Translation/DragonQuestXI3DSTranslation/releases/download/v1.2/dqxi-en-v1.2.zip"
    ]
+  },
+  {
+   "id": "dqxi-orchestral-music",
+   "version": "1.1",
+   "title_id": "0004000000199200",
+   "name": "Orchestral music",
+   "description": "Orchestral recordings for 97 of the game's songs. Doesn't need any other patch.",
+   "author": "Akoi89",
+   "size": 429323261,
+   "sha256": "9729de61880b999a53143741445b5ee3c295099e0a837180af7da7f45c901172",
+   "urls": [
+    "https://github.com/Akoi89/dqxi-3ds-orchestral-music/releases/download/v1.1/dqxi-orchestral-music-1.1.zip"
+   ],
+   "game": "Dragon Quest XI",
+   "update_version": "none"
+  },
+  {
+   "id": "dqxi-en-voices",
+   "version": "1.2",
+   "title_id": "0004000000199200",
+   "name": "English voices",
+   "description": "English voices for story scenes, battles and movies. Needs World Tree's English patch 1.2.",
+   "author": "Akoi89",
+   "requires": {
+    "id": "dqxi-en",
+    "versions": [
+     {
+      "version": "1.2",
+      "code_crc": 4287139922
+     }
+    ]
+   },
+   "size": 847213246,
+   "sha256": "a6398aa4a4fdc67d867360e4d13cc7410349ea6b66760aabd5f846e6c820c6af",
+   "urls": [
+    "https://github.com/Akoi89/dqxi-3ds-english-voices/releases/download/v1.2/dqxi-en-voices-1.2.zip"
+   ],
+   "game": "Dragon Quest XI",
+   "update_version": "none"
   }
  ]
 }
