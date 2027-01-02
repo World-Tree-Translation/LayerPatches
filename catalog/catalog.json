@@ -1,7 +1,7 @@
 {
  "format": 1,
- "serial": 18,
- "generated": "2027-01-02T08:13:16Z",
+ "serial": 19,
+ "generated": "2027-01-02T12:48:15Z",
  "min_app_version": "1.8.1",
  "app": {
   "version": "1.8.3",
@@ -66,8 +66,7 @@
    "urls": [
     "https://github.com/Akoi89/dqxi-3ds-orchestral-music/releases/download/v1.1/dqxi-orchestral-music-1.1.zip"
    ],
-   "game": "Dragon Quest XI",
-   "update_version": "none"
+   "game": "Dragon Quest XI"
   },
   {
    "id": "dqxi-en-voices",
@@ -90,8 +89,7 @@
    "urls": [
     "https://github.com/Akoi89/dqxi-3ds-english-voices/releases/download/v1.2/dqxi-en-voices-1.2.zip"
    ],
-   "game": "Dragon Quest XI",
-   "update_version": "none"
+   "game": "Dragon Quest XI"
   }
  ]
 }
